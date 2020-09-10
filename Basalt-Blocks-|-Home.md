@@ -1,0 +1,1 @@
+2 Basalt blocks, not enough? Not worth the time to gather? This Forge mod adds basalt blocks to further decorate your world, house, or nether castle! Below you can find all the added blocks. Recipes are the same as all other recipes like Blackstone, cobblestone, etc. Minecraft Basalt blocks drop basalt Cobblestone and can be smelted back into Minecraft basalt.
